@@ -3,12 +3,12 @@ package controller;
 import model.Task;
 
 import java.util.ArrayList;
-import java.util.Objects;
 
 public class TaskController {
 
     private ArrayList<Task> tasksList;
     private long id;
+    FileController fileController;
 
     //Inicializer empty ArrayList
     public TaskController(){
@@ -28,11 +28,19 @@ public class TaskController {
         }
         id++;
         return tasksList.add(task);
+    }
+
+    public void listTaks(){
+        tasksList.stream().forEach(Task::showData);
+        tasksList.stream().filter(task -> task.getPerson().getName().equals("name")).
+                toList().forEach(Task::showData);
 
     }
 
+    public void exportCSV(){
+        System.out.println("Exportacion de tarea a CSV");
+        fileController.exportCsv1();
 
-
-
+    }
 
 }

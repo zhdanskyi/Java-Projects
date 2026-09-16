@@ -22,7 +22,6 @@ public abstract class Task {
 
 
     }
-    @Override
     public void completeTask(){
 
         System.out.println("Esta tarea esta completada por defecto");
@@ -49,6 +48,14 @@ public abstract class Task {
         return title;
     }
 
+    public Person getPerson() {
+        return person;
+    }
+
+    public void setPerson(Person person) {
+        this.person = person;
+    }
+
     public void setTitle(String title) {
         this.title = title;
     }
@@ -68,4 +75,5 @@ public abstract class Task {
     public void setComplete(boolean complete) {
         this.complete = complete;
     }
+
 }

@@ -6,11 +6,11 @@ public class WorkTask extends Task {
 
     private  Person person;
 
-    public WorkTask(){
+    ///public WorkTask(){
 
 
 
-    }
+    //}
 
     //contstructors
     public WorkTask(String title, int level, Person person) {
@@ -43,7 +43,7 @@ public class WorkTask extends Task {
     @Override
     public void completeTask(){
 
-        System.out.println("Correo enviado a :"this.ge);
+        //System.out.println("Correo enviado a :"this.ge);
 
     }
 
