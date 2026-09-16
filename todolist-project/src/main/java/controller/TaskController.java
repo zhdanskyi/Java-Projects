@@ -1,9 +1,6 @@
 package controller;
-
 import model.Task;
-
 import java.util.ArrayList;
-
 public class TaskController {
 
     private ArrayList<Task> tasksList;
